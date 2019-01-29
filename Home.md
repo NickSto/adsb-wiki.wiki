@@ -1,8 +1,8 @@
 Welcome to adsb-wiki!
 
 
-* [[RTL Bias Tee|rtl_biast]]
+* [[RTL Bias Tee]]
 
 * [[How to change gain]]
 
-* [[Which Gain to use|which_gain]]
+* [[Optimzing gain]]
