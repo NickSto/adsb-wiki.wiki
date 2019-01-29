@@ -3,6 +3,6 @@ Welcome to adsb-wiki!
 
 * [[RTL Bias Tee|rtl_biast]]
 
-* [[Setting Gain|setting_gain]]
+* [[How to change gain]]
 
 * [[Which Gain to use|which_gain]]
