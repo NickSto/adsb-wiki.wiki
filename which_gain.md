@@ -1,0 +1,1 @@
+### [Thoughts on optimzing gain (FA)](https://discussions.flightaware.com/t/thoughts-on-optimizing-gain/44482)
