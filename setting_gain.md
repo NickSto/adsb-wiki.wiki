@@ -1,0 +1,1 @@
+[Flightaware thread on setting gain](https://discussions.flightaware.com/t/for-beginners-how-to-set-change-gain/30201)
