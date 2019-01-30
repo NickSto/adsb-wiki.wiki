@@ -5,4 +5,4 @@ Welcome to adsb-wiki!
 
 * [[How to change gain]]
 
-* [[Optimzing gain]]
+* [[Optimizing gain]]
