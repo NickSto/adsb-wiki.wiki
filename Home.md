@@ -6,3 +6,5 @@ Welcome to adsb-wiki!
 * [[How to change gain]]
 
 * [[Optimizing gain]]
+
+* [[Installing dump1090-fa]]
