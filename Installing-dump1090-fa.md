@@ -2,7 +2,7 @@
 
 skip to "dump1090-fa package installation" if you don't use FR24
 
-#### 1: fr24feed settings for people using it:
+#### 1. fr24feed settings for people using it:
 
 <details><summary>expand/collapse</summary>
 <p>
@@ -33,7 +33,7 @@ sudo systemctl restart fr24feed
 
 -----
 
-#### 2: dump1090-fa package installation
+#### 2. dump1090-fa package installation
 
 <details><summary>expand/collapse</summary>
 <p>
@@ -61,7 +61,7 @@ http://IP-address/dump1090-fa/
 
 -----
 
-#### 3: configuring dump1090-fa gain
+#### 3. configuring dump1090-fa gain
 
 <details><summary>expand/collapse</summary>
 <p>
@@ -95,7 +95,7 @@ sudo systemctl restart dump1090-fa
 
 -----
 
-#### 4: configuring dump1090-fa location
+#### 4. configuring dump1090-fa location
 
 <details><summary>expand/collapse</summary>
 <p>
@@ -122,7 +122,7 @@ sudo systemctl restart dump1090-fa
 
 -----
 
-#### 5: Troubleshooting dump1090-fa
+#### 5. Troubleshooting dump1090-fa
 To check if everything worked, you can take a look at the log:
 ```
 sudo journalctl -e -u dump1090-fa
