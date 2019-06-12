@@ -2,6 +2,9 @@
 
 skip to "dump1090-fa package installation" if you don't use FR24
 
+I've also made an automatic script that takes care of the first 2 steps. A helper to change gain is also included.
+https://github.com/wiedehopf/adsb-wiki#install-script-for-dump1090-fa
+
 #### 1. fr24feed settings for people using it:
 
 <details><summary>expand/collapse</summary>
