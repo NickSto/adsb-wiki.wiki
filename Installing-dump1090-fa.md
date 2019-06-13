@@ -69,6 +69,7 @@ http://IP-address/dump1090-fa/
 <details><summary>expand/collapse</summary>
 <p>
 Open the configuration file:
+
 ```
 sudo nano /etc/default/dump1090-fa
 ```
