@@ -4,9 +4,10 @@
 awk "$(cat /run/dump1090*/stats.json| grep total | sed 's/.*accepted":\[\([0-9]*\).*strong_signals":\([0-9]*\).*/BEGIN {printf "\\nPercentage of strong messages: %.3f \\n" , \2 * 100 \/ \1}/')"
 ```
 
+
 **Percentages around 5 are what you should be aiming for.**
 
-If you live close to an airport even 10% or 15% can be an optimal value.
+If you live close to an airport even 10% can be an optimal value, i'd still prefer 5%.
 
 If you have very occasional helicopters / small plane that fly close by but most other traffic is far away you might need to go for 0.5 % or even lower to make sure the close by traffic is received.
 
