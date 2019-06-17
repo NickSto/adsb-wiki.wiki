@@ -9,6 +9,11 @@
 
 <details><summary>expand/collapse</summary>
 <p>
+Fix readonly problems with pi24 image:
+```
+mount -o remount,rw /
+sed -i -e 's?$(mount | grep " on / " | grep rw)?{ mount | grep " on / " | grep rw; }?' /usr/lib/fr24/fr24feed_updater.sh
+```
 
 Open the fr24feed settings:
 
