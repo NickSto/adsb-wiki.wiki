@@ -1,5 +1,3 @@
-## Installing dump1090-fa
-
 - Alternative to manual installation: Automatic script on this page:
   https://github.com/wiedehopf/adsb-wiki#1-install-script-for-dump1090-fa
 
