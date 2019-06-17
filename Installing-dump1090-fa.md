@@ -1,13 +1,11 @@
 ## Installing dump1090-fa
 
-Alternative to manual installation: Automatic script on this page:
+- Alternative to manual installation: Automatic script on this page:
+  https://github.com/wiedehopf/adsb-wiki#install-script-for-dump1090-fa
 
-https://github.com/wiedehopf/adsb-wiki#install-script-for-dump1090-fa
+- Manual installation and configuring location is explained on this page.
 
-Manual installation and configuring location is explained on this page.
-
-
-skip to "dump1090-fa package installation" if you don't use FR24
+- skip to "dump1090-fa package installation" if you don't use FR24
 
 #### 1. fr24feed settings for people using it:
 
