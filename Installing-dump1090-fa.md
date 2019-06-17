@@ -1,7 +1,9 @@
 ## Installing dump1090-fa
 
-I've also made an automatic script that takes care of the first 2 steps. A helper to change gain is also included.
+Alternative to manual installation: Automatic script on this page:
 https://github.com/wiedehopf/adsb-wiki#install-script-for-dump1090-fa
+
+Manual installation and configuring location is explained on this page.
 
 skip to "dump1090-fa package installation" if you don't use FR24
 
