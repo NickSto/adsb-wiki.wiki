@@ -6,13 +6,13 @@
 - if the percentage of strong signals is less than 1 percent -> gain is increased
 - thresholds adjustable in /etc/default/dump1090-fa-autogain
 
-#### Installation:
+### Installation:
 
 ```
 sudo bash -c "$(wget -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/dump1090-fa-autogain.sh)"
 ```
 
-#### Removal / Deinstallation:
+### Removal / Deinstallation:
 
 ```
 sudo rm /etc/cron.d/dump1090-fa-autogain
