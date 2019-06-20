@@ -30,7 +30,7 @@ Available gain settings:
 
 ---
 
-## 1.2 Configure dump1090-fa location
+## Configure dump1090-fa location
 
 See the explanation here:
 https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
