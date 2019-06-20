@@ -12,6 +12,10 @@
 sudo bash -c "$(wget -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/dump1090-fa-autogain.sh)"
 ```
 
+### Configuration:
+
+- not required, will automatically adjust gain one step if required at night
+
 ### Removal / Deinstallation:
 
 ```
