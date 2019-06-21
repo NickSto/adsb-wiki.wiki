@@ -8,6 +8,7 @@ awk "$(cat /run/dump1090*/stats.json| grep total | sed 's/.*accepted":\[\([0-9]*
 **Percentages around 5 are what you should be aiming for.**
 
 If you live close to an airport even 10% can be an optimal value, i'd still prefer 5%.
+
 (If you would like the gain to be automatically adjusted to achieve a percentage between 1% and 5%, check out this script: https://github.com/wiedehopf/adsb-wiki/wiki/Automatic-gain-optimization-for-dump1090-fa)
 
 If you have very occasional helicopters / small plane that fly close by but most other traffic is far away you might need to go for 0.5 % or even lower to make sure the close by traffic is received.
