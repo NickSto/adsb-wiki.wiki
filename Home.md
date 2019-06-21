@@ -10,7 +10,7 @@ Welcome to adsb-wiki!
 
 * [[Installing dump1090-fa]]
 
-* [[Automatic gain adjustment for dump1090-fa]]
+* [[Automatic gain optimization for dump1090-fa]]
 
 * [[Automatic installation for dump1090-fa]]
 
