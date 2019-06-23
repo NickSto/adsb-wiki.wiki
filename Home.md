@@ -18,3 +18,5 @@ Welcome to adsb-wiki!
 
 * [[Useful items for purchase]]
 
+* [[Testing rtl-sdr USB receivers / DVB-T sticks]]
+
