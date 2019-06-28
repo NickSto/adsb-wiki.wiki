@@ -1,8 +1,11 @@
 Includes the following:
 
-* [[Automatic gain optimization for dump1090-fa]]
 
 * [[Automatic installation for dump1090-fa]]
+
+* Configures fr24feed to work with dump1090-fa
+
+* [[Automatic gain optimization for dump1090-fa]]
 
 * [Retro interface for dump1090-fa](https://github.com/wiedehopf/dump1090-retro-html#dump1090-retro-html)
 
