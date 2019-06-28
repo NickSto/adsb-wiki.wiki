@@ -14,6 +14,8 @@ Welcome to adsb-wiki!
 
 * [[Automatic installation for dump1090-fa]]
 
+* [[Bundle install]]
+
 * [[RSSI Signal Strength column for dump1090 fa webinterface]]
 
 * [[Useful items for purchase]]
