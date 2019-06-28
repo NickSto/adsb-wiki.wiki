@@ -16,7 +16,7 @@ Welcome to adsb-wiki!
 
 * [Retro interface for dump1090-fa](https://github.com/wiedehopf/dump1090-retro-html#dump1090-retro-html)
 
-* [[Bundle install]]
+* [[Bundle install for dump1090fa]]
 
 * [[RSSI Signal Strength column for dump1090 fa webinterface]]
 
