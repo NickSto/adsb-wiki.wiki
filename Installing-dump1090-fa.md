@@ -1,4 +1,4 @@
-- Alternative to manual installation: [[ Automatic-installation-for-dump1090-fa ]]
+- Alternative to manual installation: [[Automatic-installation-for-dump1090-fa]]
 
 - Manual installation and configuring location is explained on this page.
 
