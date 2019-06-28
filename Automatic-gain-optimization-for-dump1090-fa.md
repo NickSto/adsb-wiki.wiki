@@ -19,5 +19,5 @@ sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wi
 ### Removal / Deinstallation:
 
 ```
-sudo rm /etc/cron.d/dump1090-fa-autogain
+sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/uninstall-dump1090-fa-autogain.sh)"
 ```
