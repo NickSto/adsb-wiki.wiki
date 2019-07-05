@@ -14,6 +14,32 @@ Includes the following:
 ```
 sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/install-complete.sh)"
 ```
+### Configuring location
+
+<details><summary>expand/collapse</summary>
+<p>
+
+You can also configure your location to have the map navigate there automatically when you open the page:
+
+```
+sudo nano /etc/default/dump1090-fa
+```
+
+Add lat and lon to the decoder options line like in the following example:
+```
+DECODER_OPTIONS="--lat 50.1 --lon 10.0 --max-range 360"
+```
+
+Ctrl-o and enter to save, Ctrl-x to exit
+
+Then restart dump1090-fa to apply the settings:
+```
+sudo systemctl restart dump1090-fa
+```
+</p>
+</details>
+
+
 
 ## Uninstall
 ```
