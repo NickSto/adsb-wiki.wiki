@@ -16,6 +16,12 @@ sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wi
 
 - not required, will automatically adjust gain one step if required at night
 
+### Logs / what is it doing?
+
+```
+sudo journalctl -eu dump1090-fa-autogain
+```
+
 ### Removal / Deinstallation:
 
 ```
