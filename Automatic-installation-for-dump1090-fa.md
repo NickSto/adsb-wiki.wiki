@@ -40,7 +40,7 @@ Use this command specifying latitude, then longitude:
 dump1090-fa-set-location 50.12344 10.23429
 ```
 
-**Note:** if you use piaware and have your location configured on flightaware, that location takes precedence!
+**Note:** If you have your location configured on flightaware, that location takes precedence!
 
 Or do it manually as described here:
 https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
