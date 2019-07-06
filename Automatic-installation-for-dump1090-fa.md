@@ -2,6 +2,7 @@
 - fixes read-only problem with pi24 image
 - installs dump1090-fa
 - makes it possible to change gain without editing a file
+- configure location easily
 
 ## Installation
 
