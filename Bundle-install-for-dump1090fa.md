@@ -13,9 +13,17 @@ Includes the following:
 ## Install
 ```
 sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/install-complete.sh)"
+hash -r
 ```
 ### Configuring location
 
+Use this command specifying latitude, then longitude:
+
+```
+dump1090-fa-set-location 50.12344 10.23429
+```
+
+OR:
 <details><summary>expand/collapse</summary>
 <p>
 
