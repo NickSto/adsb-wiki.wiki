@@ -9,6 +9,7 @@ Paste or enter the following command:
 
 ```
 sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/install-dump1090-fa.sh)"
+hash -r
 ```
 
 -----
@@ -32,5 +33,11 @@ Available gain settings:
 
 ## Configure dump1090-fa location
 
-See the explanation here:
+Use this command specifying latitude, then longitude:
+
+```
+dump1090-fa-set-location 50.12344 10.23429
+```
+
+Or do it manually as described here:
 https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
