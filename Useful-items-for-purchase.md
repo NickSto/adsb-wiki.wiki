@@ -5,7 +5,7 @@ Highly recommended combination:
 
 USB receivers / dongles:
 - rtl-sdr.com v3 dongle: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
-- Flightaware ProStick Plus: https://www.amazon.com/FlightAware-FA-PROSTICKPLUS-1-Receiver-Built-Filter/dp/B01M7REJJW
+- Flightaware ProStick Plus: https://www.amazon.com/dp/B01M7REJJW
 - Green Radarbox Flightstick: https://www.radarbox24.com/store
 
 Good cheap starting antenna:
