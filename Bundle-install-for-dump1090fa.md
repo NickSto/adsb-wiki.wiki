@@ -12,7 +12,7 @@ Includes the following:
 
 ## Install
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/install-complete.sh)"
+sudo bash -c "$(wget -q -O - raw.githubusercontent.com/wiedehopf/adsb-wiki/master/install-complete.sh)"
 hash -r
 ```
 ### Configuring location
