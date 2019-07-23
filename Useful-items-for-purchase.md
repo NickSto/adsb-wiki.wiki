@@ -1,4 +1,4 @@
-### Highly recommended combination:
+### Highly recommended combination of LNA + dongle:
 
 - https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
 - https://rtl-sdr.com/new-product-rtl-sdr-blog-1090-mhz-ads-b-lna/
