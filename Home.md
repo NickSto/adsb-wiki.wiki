@@ -2,6 +2,8 @@ Welcome to adsb-wiki!
 
 * [[wiedehopf's projects]]
 
+* [[Debug commands]]
+
 * [[RTL Bias Tee]]
 
 * [[How to change gain]]
