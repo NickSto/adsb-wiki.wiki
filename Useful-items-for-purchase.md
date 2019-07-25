@@ -25,7 +25,7 @@
 - All those better antennas require a cable like one of these (male N to male SMA)
  https://www.amazon.com/MPD-Digital-Shielded-Cable-Connectors/dp/B07RG6BTLC/
 
-### Raspberry Pi
+### Raspberry Pi and sd-card
 - https://www.amazon.com/CanaKit-Raspberry-Premium-Clear-Supply/dp/B07BC7BMHY
 - https://www.amazon.com/dp/B06XX29S9Q
 
