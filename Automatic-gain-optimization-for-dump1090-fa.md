@@ -12,6 +12,16 @@
 sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/dump1090-fa-autogain.sh)"
 ```
 
+### Testing it, rough adjustment
+
+```
+hash -r
+while sleep 180; do sudo dump1090-fa-autogain; done
+```
+
+Some errors are normal, but it should still change the gain or report that it doesn't need changing.
+When it starts going back and forth or doesn't change anymore, just press Ctrl-C to stop it.
+
 ### Configuration:
 
 - not required, will automatically adjust gain one step if required at night
