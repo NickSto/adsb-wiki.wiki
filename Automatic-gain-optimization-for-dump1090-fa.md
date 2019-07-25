@@ -14,12 +14,15 @@ sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wi
 
 ### Testing it, rough adjustment
 
+
+Run this every 5 or 10 minutes:
 ```
-while sleep 200; do sudo /usr/local/bin/dump1090-fa-autogain; done
+sudo /usr/local/bin/dump1090-fa-autogain
 ```
 
 Some errors are normal, but it should still change the gain or report that it doesn't need changing.
-When it starts going back and forth or doesn't change anymore, just press Ctrl-C to stop it.
+If there aren't many planes around this might be unreliable and you should wait for the nightly adjustment.
+
 
 ### Configuration:
 
