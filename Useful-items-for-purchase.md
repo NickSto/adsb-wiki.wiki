@@ -25,6 +25,10 @@
 - All those better antennas require a cable like one of these (male N to male SMA)
  https://www.amazon.com/MPD-Digital-Shielded-Cable-Connectors/dp/B07RG6BTLC/
 
+### Raspberry Pi
+- https://www.amazon.com/CanaKit-Raspberry-Premium-Clear-Supply/dp/B07BC7BMHY
+- https://www.amazon.com/dp/B06XX29S9Q
+
 
 ### Filtered low noise amplifiers (LNAs):
 - https://www.rtl-sdr.com/new-product-rtl-sdr-blog-1090-mhz-ads-b-lna/
