@@ -16,7 +16,7 @@ sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wi
 
 ```
 hash -r
-while sleep 180; do sudo dump1090-fa-autogain; done
+while sleep 200; do sudo dump1090-fa-autogain; done
 ```
 
 Some errors are normal, but it should still change the gain or report that it doesn't need changing.
