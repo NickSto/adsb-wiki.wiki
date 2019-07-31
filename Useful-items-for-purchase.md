@@ -1,7 +1,9 @@
 ### Highly recommended combination of LNA + dongle:
 
-- https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
+- https://www.amazon.com/NooElec-NESDR-SMArTee-SDR-R820T2-Based/dp/B079C3FHPG
 - https://rtl-sdr.com/new-product-rtl-sdr-blog-1090-mhz-ads-b-lna/
+
+(always on bias-t: no software configuration needed to supply power to the LNA)
 
 ### USB receivers / dongles:
 - rtl-sdr.com v3 dongle: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
