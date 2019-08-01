@@ -1,7 +1,20 @@
 
 
 ### Lighttpd
+
 ```
 sudo journalctl --no-pager -u lighttpd
 ls /etc/lighttpd/conf-enabled 
+```
+
+### dump1090-fa
+
+```
+sudo journalctl --no-pager -u dump1090-fa
+```
+
+### Test the rtl-sdr receiver
+
+```
+sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/rtl_test.sh)"
 ```
