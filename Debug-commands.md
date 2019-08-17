@@ -13,6 +13,12 @@ ls /etc/lighttpd/conf-enabled
 sudo journalctl --no-pager -u dump1090-fa
 ```
 
+### dump978-fa
+
+```
+sudo journalctl --no-pager -u dump978-fa
+```
+
 ### Test the rtl-sdr receiver
 
 ```
