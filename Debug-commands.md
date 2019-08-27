@@ -1,13 +1,14 @@
 ### Posting logs on the flightaware forum:
 
 enclose any log or code you post in \`\`\`, like this:
-`
+
 ```
+\\`\\`\\`
 text
 text
 text
 ```
-`
+
 ### Lighttpd
 
 ```
