@@ -37,3 +37,10 @@ sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wi
 ```
 sudo dmesg --ctime | grep voltage
 ```
+
+### graphs1090
+
+```
+sudo journalctl --no-pager -u collectd
+sudo /usr/share/graphs1090/graphs1090.sh
+```
