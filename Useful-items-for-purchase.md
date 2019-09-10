@@ -1,11 +1,11 @@
 ### Highly recommended combination of LNA + dongle:
 
-- receiver: https://www.amazon.com/NooElec-NESDR-SMArTee-SDR-R820T2-Based/dp/B079C3FHPG
 - LNA: https://rtl-sdr.com/new-product-rtl-sdr-blog-1090-mhz-ads-b-lna/
 - short connecting cable for the two: https://www.amazon.com/DZS-Elec-Connecting-Coaxial-Extender/dp/B072FS4WMK
 
+- receiver/dongle: https://www.amazon.com/NooElec-NESDR-SMArTee-SDR-R820T2-Based/dp/B079C3FHPG
 (always on bias-t: no software configuration needed to supply power to the LNA)
-
+- alternative dongle, bias-t to be activated via software: rtl-sdr.com v3 dongle https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
 ### USB receivers / dongles:
 - rtl-sdr.com v3 dongle: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
 - Flightaware ProStick Plus: https://www.amazon.com/dp/B01M7REJJW
