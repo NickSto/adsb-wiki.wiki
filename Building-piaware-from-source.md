@@ -22,6 +22,7 @@ git checkout -f
 ```
 ./sensible-build.sh stretch
 cd package-stretch
+rm ../piaware_*.deb
 dpkg-buildpackage -b
-sudo dpkg -i ../piaware_3*.deb
+sudo dpkg -i ../piaware_*.deb
 ```
