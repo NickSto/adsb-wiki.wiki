@@ -1,6 +1,8 @@
 Condensed information mainly from: https://discussions.flightaware.com/t/odroid-n2-airspy-now-running/48505
 
-Getting airspy-conf or fr24feed/planefinder to run on the Odroid N2 requires a few extra steps:
+## Adding the ability to run 32 bit programs
+
+Required for airspy_adsb and 32 bit only feed clients like planefinder or fr24feed
 
 ```
 sudo dpkg --add-architecture armhf
@@ -10,20 +12,35 @@ sudo apt install libc6:armhf libstdc++6:armhf libusb-1.0-0:armhf
 sudo ldconfig
 ```
 
-Now try installing dump1090-fa, this might not work:
+## Installing dump1090-fa (required)
+
+(this might not work)
+
 ```
 cd /tmp
 wget -q -O /tmp/repository.deb http://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_3.7.1_all.deb
 sudo dpkg -i /tmp/repository.deb
 sudo apt update
 sudo apt install dump1090-fa
-sudo apt install pia
 ```
 
-If it doesn't work, you will have to compile dump1090-fa from source: [[Building dump1090-fa from source]]
+If it doesn't work, do this: [[Building dump1090-fa from source]]
 
-Try installing piaware:
+## Installing airspy_adsb
+
+To install airspy_adsb, use my script:
+https://github.com/wiedehopf/airspy-conf#airspy-conf
+(requires dump1090-fa to be already installed)
+
+## Installing piaware (optional):
+
 ```
 sudo apt install piaware
 ```
+
 If it doesn't work: [[Building piaware from source]]
+
+
+## Other feeders
+
+Other feeders should work now out of the box, if they don't work and don't offer an arm64 version you are out of luck. But they should hopefully work.
