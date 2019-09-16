@@ -30,3 +30,6 @@ Welcome to adsb-wiki!
 
 * [[Odroid N2 and feeding]]
 
+* [[Building piaware from source]]
+
+* [[Building dump1090-fa from source]]
