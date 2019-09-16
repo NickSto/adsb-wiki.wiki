@@ -27,3 +27,6 @@ Welcome to adsb-wiki!
 * [[Testing rtl-sdr USB receivers / DVB-T sticks]]
 
 * [[systemd service for mlat-client]]
+
+* [[Odroid N2 and feeding]]
+
