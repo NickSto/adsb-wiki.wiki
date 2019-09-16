@@ -1,6 +1,6 @@
 ## Install required packages
 ```
-sudo apt install -y git devscripts build-essential debhelper  
+sudo apt install -y git devscripts build-essential debhelper libusb-1.0-0-dev
 sudo apt install -y librtlsdr-dev pkg-config dh-systemd libncurses5-dev libbladerf-dev
 ```
 
