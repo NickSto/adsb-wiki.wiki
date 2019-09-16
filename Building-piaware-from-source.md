@@ -1,4 +1,4 @@
-Install required packages
+## Install required packages
 ```
 sudo apt install -y git devscripts build-essential debhelper  
 sudo apt install -y tcl8.6-dev autoconf python3-dev python3-venv  
@@ -8,7 +8,7 @@ sudo apt install -y libboost-system-dev libboost-program-options-dev
 sudo apt install -y libboost-regex-dev libboost-filesystem-dev
 ```
 
-Get the source:
+## Get the source:
 
 ```
 git clone https://github.com/flightaware/piaware_builder.git  
@@ -17,7 +17,7 @@ git pull -f
 git checkout -f
 ```
 
-Build and install the package:
+## Build and install the package:
 
 ```
 ./sensible-build.sh stretch
