@@ -8,13 +8,18 @@ sudo apt install -y libboost-system-dev libboost-program-options-dev
 sudo apt install -y libboost-regex-dev libboost-filesystem-dev
 ```
 
+Get the source:
+
 ```
 git clone https://github.com/flightaware/piaware_builder.git  
 cd  piaware_builder
-
 git pull -f
 git checkout -f
+```
 
+Build and install the package:
+
+```
 ./sensible-build.sh stretch
 cd package-stretch
 dpkg-buildpackage -b
