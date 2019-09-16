@@ -7,3 +7,16 @@ sudo apt install -y tcllib tcl-tls itcl3 net-tools
 sudo apt install -y libboost-system-dev libboost-program-options-dev 
 sudo apt install -y libboost-regex-dev libboost-filesystem-dev
 ```
+
+```
+git clone https://github.com/flightaware/piaware_builder.git  
+cd  piaware_builder
+
+git pull -f
+git checkout -f
+
+./sensible-build.sh stretch
+cd package-stretch
+dpkg-buildpackage -b
+sudo dpkg -i ../piaware_3*.deb
+```
