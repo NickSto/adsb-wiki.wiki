@@ -1,5 +1,7 @@
 Condensed information mainly from: https://discussions.flightaware.com/t/odroid-n2-airspy-now-running/48505
 
+**Using an Armbian image instead of an Ubuntu image is highly recommended!**
+
 ## Adding the ability to run 32 bit programs (required)
 
 Required for airspy_adsb and 32 bit only feed clients like planefinder or fr24feed
