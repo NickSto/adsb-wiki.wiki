@@ -1,6 +1,6 @@
 Condensed information mainly from: https://discussions.flightaware.com/t/odroid-n2-airspy-now-running/48505
 
-## Adding the ability to run 32 bit programs
+## Adding the ability to run 32 bit programs (required)
 
 Required for airspy_adsb and 32 bit only feed clients like planefinder or fr24feed
 
