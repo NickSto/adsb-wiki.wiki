@@ -44,3 +44,10 @@ sudo dmesg --ctime | grep voltage
 sudo journalctl --no-pager -u collectd
 sudo /usr/share/graphs1090/graphs1090.sh
 ```
+
+
+### airspy_adsb
+
+```
+sudo journalctl --no-pager -u airspy_adsb
+```
