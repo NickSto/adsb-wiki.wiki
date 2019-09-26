@@ -23,6 +23,8 @@
 
 ### Better, a little pricier antennas:
 - https://www.ebay.de/itm/303279152783 (fitting cable https://www.ebay.de/itm/303219313552)
+- if the above links don't work, look at the link below
+- https://www.ebay.de/sch/stanislavpalo130/m.html
 - https://store.adsbexchange.com/products/5-5dbi-1090-978-antenna
 - https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
 - Premium: https://dpdproductions.com/collections/aviation-base-mobile-antennas/products/ads-b-vertical-outdoor-base-antenna
