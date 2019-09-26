@@ -22,7 +22,7 @@
 - Or via your local supplier LMR195, LMR200, CFD200 cable.
 
 ### Better, a little pricier antennas:
-- https://www.ebay.de/itm/293133285200 (fitting cable https://www.ebay.de/itm/303219313552)
+- https://www.ebay.de/itm/303279152783 (fitting cable https://www.ebay.de/itm/303219313552)
 - https://store.adsbexchange.com/products/5-5dbi-1090-978-antenna
 - https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
 - Premium: https://dpdproductions.com/collections/aviation-base-mobile-antennas/products/ads-b-vertical-outdoor-base-antenna
