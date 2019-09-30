@@ -15,11 +15,11 @@
 - https://www.ebay.de/itm/253915016420
 - requires adapter: https://www.ebay.de/itm/352599709689
 
-### Good coax SMA:
-- https://www.amazon.de/DELOCK-Stecker-Buchse-CFD200-loss/dp/B00A8FUX40
-  (Shorter lengths are always better)
-- https://www.amazon.com/Delock-Antenna-Cable-Plug-CFD200/dp/B00A8FUX40
-- Or via your local supplier LMR195, LMR200, CFD200 cable.
+### Coax choices:
+- LMR400 or MPD400 is best
+- If the LNA is close to the antenna the rest of the cable run doesn't matter as much.
+- LMR240 or Belden H155 is also quite good coax
+- Short runs or after an LNA: LMR195, CFD200
 
 ### Better, a little pricier antennas:
 - https://www.ebay.de/itm/303279152783 (fitting cable https://www.ebay.de/itm/303219313552)
