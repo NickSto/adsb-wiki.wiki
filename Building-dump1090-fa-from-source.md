@@ -2,7 +2,7 @@
 ```
 sudo apt update
 sudo apt install -y git build-essential debhelper libusb-1.0-0-dev lighttpd
-sudo apt install -y librtlsdr-dev pkg-config dh-systemd libncurses5-dev libbladerf-dev
+sudo apt install -y librtlsdr-dev pkg-config dh-systemd libbladerf-dev
 ```
 
 ## Get the source:
