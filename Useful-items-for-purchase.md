@@ -40,5 +40,8 @@
 - https://www.rtl-sdr.com/new-product-rtl-sdr-blog-1090-mhz-ads-b-lna/
 - https://store.uputronics.com/index.php?route=product/product&path=59&product_id=50
 
+### Cavity filter:
+- http://shop.sysmocom.de/products/cf1090-kt30-wideband
+
 Interesting filter for other amplifiers (i would still prefer an LNA with builtin SAW filter):
 https://www.ebay.com/itm/1-SMA-M-F-50-VBFZ-1065-Bandpass-Filter-Mini-Circuits-for-FlightAware-1090MHz/132406298935
