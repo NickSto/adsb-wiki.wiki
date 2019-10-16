@@ -8,10 +8,9 @@ sudo apt install -y librtlsdr-dev pkg-config dh-systemd libbladerf-dev
 ## Get the source:
 
 ```
-git clone https://github.com/flightaware/dump1090.git
-cd dump1090
-git pull -f
-git checkout -f
+rm -rf /tmp/dump1090-fa
+git clone https://github.com/flightaware/dump1090.git /tmp/dump1090-fa
+cd /tmp/dump1090
 ```
 
 ## Build and install the package:
