@@ -20,6 +20,7 @@
 - If the LNA is close to the antenna the rest of the cable run doesn't matter as much.
 - LMR240 or Belden H155 is also quite good coax
 - Short runs or after an LNA: LMR195, CFD200
+- US amazon: https://amzn.to/31xFkDM
 
 ### Better, a little pricier antennas:
 - https://www.ebay.de/itm/303279152783 (fitting cable https://www.ebay.de/itm/303219313552)
