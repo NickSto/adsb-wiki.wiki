@@ -56,3 +56,9 @@ sudo /usr/share/graphs1090/graphs1090.sh
 ```
 sudo journalctl --no-pager -u airspy_adsb
 ```
+
+### blacklist rtl dvb-t kernel drivers
+
+```
+echo -e 'blacklist rtl2832\nblacklist dvb_usb_rtl28xxu\nblacklist rtl8192cu\nblacklist rtl8xxxu\n' | sudo tee /etc/modprobe.d/blacklist-rtl-sdr.conf
+```
