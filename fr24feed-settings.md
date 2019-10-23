@@ -35,5 +35,7 @@ sudo systemctl restart fr24feed
 ```
 
 
+#### for people reading this after everything has already stopped working:
+
 If your setup has already stopped working you can try these steps to get it going again:
 https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa
