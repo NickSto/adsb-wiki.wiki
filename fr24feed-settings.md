@@ -1,11 +1,14 @@
 These fr24feed settigs are meant for people who already have dump1090 running / are feeding another site:
 
 
-fr24feed installation configuration dialogue:
-Receiver: Beast (Network)
-Host: 127.0.0.1
-Port: 30005
+### fr24feed installation configuration dialogue
 
+- Receiver: Beast (Network)
+- Host: 127.0.0.1
+- Port: 30005
+
+
+### Checking the configuration file after installation
 
 Open the fr24feed settings:
 
