@@ -65,6 +65,13 @@ sudo apt install -y dump1090-fa
 You should now have the map available at the IP-address of your pi:
 http://IP-address/dump1090-fa/
 
+If it's not working try the following commands:
+```
+wget -O /tmp/rtl-sdr.rules https://raw.githubusercontent.com/osmocom/rtl-sdr/master/rtl-sdr.rules
+sudo cp /tmp/rtl-sdr.rules /etc/udev/rules.d/
+sudo reboot
+```
+
 </p>
 </details>
 
