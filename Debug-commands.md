@@ -62,3 +62,18 @@ sudo journalctl --no-pager -u airspy_adsb
 ```
 echo -e 'blacklist rtl2832\nblacklist dvb_usb_rtl28xxu\nblacklist rtl8192cu\nblacklist rtl8xxxu\n' | sudo tee /etc/modprobe.d/blacklist-rtl-sdr.conf
 ```
+
+
+### RPi Airspy lost samples
+
+Any other USB devices plugged in?
+
+You can check throttling and voltage:
+
+```
+vcgencmd get_throttled
+sudo dmesg --ctime | grep voltage
+```
+
+You can also try using force_turbo=1 in your /boot/config.txt if the RPi is switching CPU frequencies and that is causing a problem. (goes from scaling to performance governor)
+Note that some form of cooling is recommended.
