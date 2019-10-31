@@ -1,8 +1,9 @@
 ## Install required packages
 ```
 sudo apt update
-sudo apt install -y git build-essential debhelper libusb-1.0-0-dev lighttpd
-sudo apt install -y librtlsdr-dev pkg-config dh-systemd libbladerf-dev
+sudo apt install -y git build-essential debhelper libusb-1.0-0-dev
+sudo apt install -y librtlsdr-dev pkg-config dh-systemd 
+sudo apt install -y libbladerf-dev libncurses5-dev lighttpd
 ```
 
 ## Get the source:
