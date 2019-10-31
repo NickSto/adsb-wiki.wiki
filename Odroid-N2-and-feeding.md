@@ -36,11 +36,7 @@ https://github.com/wiedehopf/airspy-conf#airspy-conf
 
 ## Installing piaware (optional):
 
-```
-sudo apt install piaware
-```
-
-If it doesn't work: [[Building piaware from source]]
+[[Building piaware from source]]
 
 
 ## Other feeders
