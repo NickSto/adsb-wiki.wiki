@@ -13,4 +13,3 @@ sed -i -e 's/LIBS = -lpthread/LIBS = -pthread -lpthread/' Makefile
 dpkg-buildpackage -b --build-profiles=rtlsdr
 sudo dpkg -i ../readsb_*.deb
 ```
-
