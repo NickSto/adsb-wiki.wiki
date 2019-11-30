@@ -77,3 +77,11 @@ sudo dmesg --ctime | grep voltage
 
 You can also try using force_turbo=1 in your /boot/config.txt if the RPi is switching CPU frequencies and that is causing a problem. (goes from scaling to performance governor)
 Note that some form of cooling is recommended.
+
+
+
+### dump1090-mutability
+
+```
+cat /var/log/dump1090-mutability.log
+```
