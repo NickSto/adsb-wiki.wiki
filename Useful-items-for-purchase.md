@@ -36,6 +36,11 @@
 - https://www.amazon.com/CanaKit-Raspberry-Premium-Clear-Supply/dp/B07BC7BMHY
 - https://www.amazon.com/dp/B06XX29S9Q
 
+### Pi4
+- https://www.adafruit.com/product/4295
+- https://www.adafruit.com/product/4298
+- https://www.amazon.com/dp/B07WG4DW52 (case for passive cooling is recommended)
+
 
 ### Filtered low noise amplifiers (LNAs):
 - https://www.rtl-sdr.com/new-product-rtl-sdr-blog-1090-mhz-ads-b-lna/
