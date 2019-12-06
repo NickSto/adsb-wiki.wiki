@@ -12,7 +12,7 @@ cd readsb
 sed -i -e 's/, libblade.*//' debian/control
 sed -i -e 's/LIBS = -lpthread/LIBS = -pthread -lpthread/' Makefile
 rm ../readsb_*.deb
-dpkg-buildpackage -b --build-profiles=rtlsdr
+dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
 sudo dpkg -i ../readsb_*.deb
 ```
 
@@ -25,6 +25,6 @@ cd readsb
 sed -i -e 's/, libblade.*//' debian/control
 sed -i -e 's/LIBS = -lpthread/LIBS = -pthread -lpthread/' Makefile
 rm ../readsb_*.deb
-dpkg-buildpackage -b --build-profiles=rtlsdr
+dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
 sudo dpkg -i ../readsb_*.deb
 ```
