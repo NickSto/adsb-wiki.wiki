@@ -18,7 +18,7 @@ git clone https://github.com/flightaware/dump1090.git /tmp/dump1090-fa
 ```
 cd /tmp/dump1090-fa
 rm /tmp/dump1090-fa_*.deb
-dpkg-buildpackage -b
+dpkg-buildpackage --no-sign -b
 sudo dpkg -i /tmp/dump1090-fa_*.deb
 ```
 
