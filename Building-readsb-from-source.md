@@ -16,7 +16,7 @@ dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
 sudo dpkg -i ../readsb_*.deb
 ```
 
-For adventurous types
+## For adventurous types
 
 ```
 rm -r readsb
