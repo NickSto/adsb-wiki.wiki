@@ -15,6 +15,15 @@ dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
 sudo dpkg -i ../readsb_*.deb
 ```
 
+
+## If you haven't got them already, install the rtl-sdr udev rules
+```
+wget -O /tmp/rtl-sdr.rules https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osmocom-rtl-sdr.rules
+sudo cp /tmp/rtl-sdr.rules /etc/udev/rules.d/
+sudo reboot
+```
+
+
 ## For adventurous types
 
 ```
