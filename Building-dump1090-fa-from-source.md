@@ -22,7 +22,7 @@ dpkg-buildpackage --no-sign -b
 sudo dpkg -i /tmp/dump1090-fa_*.deb
 ```
 
-## If you haven't got them already, install the rtl-sdr udev rules
+## Install the rtl-sdr udev rules
 ```
 wget -O /tmp/rtl-sdr.rules https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osmocom-rtl-sdr.rules
 sudo cp /tmp/rtl-sdr.rules /etc/udev/rules.d/
