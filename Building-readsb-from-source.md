@@ -1,9 +1,13 @@
+## Install required packages:
+
 ```
 sudo apt update
 sudo apt install -y git build-essential debhelper libusb-1.0-0-dev
 sudo apt install -y librtlsdr-dev librtlsdr0 pkg-config dh-systemd 
 sudo apt install -y libncurses5-dev lighttpd
 ```
+
+## Compile and install readsb:
 
 ```
 rm -r readsb
@@ -15,6 +19,7 @@ dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
 sudo dpkg -i ../readsb_*.deb
 ```
 
+-----
 
 ## Install the rtl-sdr udev rules
 ```
