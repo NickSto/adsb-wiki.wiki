@@ -17,7 +17,8 @@ The correct symbol may not be on your keyboard, in that case you can copy the li
 
 ```
 sudo journalctl --no-pager -u lighttpd
-ls /etc/lighttpd/conf-enabled 
+ls /etc/lighttpd/conf-enabled
+grep mod_setenv /etc/lighttpd/ -rnT
 ```
 
 ### dump1090-fa
