@@ -51,8 +51,8 @@ sudo systemctl restart fr24feed
 Execute the following commands:
 
 ```
-wget http://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_3.7.1_all.deb
-sudo dpkg -i piaware-repository_3.7.1_all.deb
+wget -O piaware.deb http://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_3.8.0_all.deb
+sudo dpkg -i piaware.deb
 sudo apt update
 sudo apt upgrade -y
 sudo apt remove -y dump1090-mutability
