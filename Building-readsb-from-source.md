@@ -29,7 +29,9 @@ sudo reboot
 ```
 
 
-## For adventurous types
+### wiedehopf's dev branch
+
+Only use this if you really know what you're doing and need this branch for some reason.
 
 ```
 rm -r readsb
