@@ -1,3 +1,5 @@
+random mlat rant:
+
 so first you need to synchronize the oscillators of two SDR receivers.
 because the system clock isn't nearly precise enough.
 so you just count the samples you get from the SDR, that turns into a timestamp that just starts at 0 when you start dump1090
