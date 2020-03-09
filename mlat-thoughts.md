@@ -1,5 +1,3 @@
-random mlat rant:
-
 so first you need to synchronize the oscillators of two SDR receivers.
 because the system clock isn't nearly precise enough.
 so you just count the samples you get from the SDR, that turns into a timestamp that just starts at 0 when you start dump1090
@@ -12,31 +10,31 @@ now if two receivers get the same message pair and that information makes it to 
 then you have a synchronization.
 now you need at least 4 synced receivers .... and then you can calculate a position from the arrival time at the 4 receivers for any message you choose.
 suffice it to say ... it's somewhat complicated.
----
+   
 other guy Last Thursday at 4:53 PM
 heh. It will take a little more time before I understand everything there. Is it way off to say that it uses signal time difference between synced receivers to geolocate aircraft?
----
+   
 wiedehopf Last Thursday at 4:54 PM
 no.
 and it syncs using ADS-B location messages :slight_smile:
----
+   
 other guy Last Thursday at 4:54 PM
 ah
----
+   
 wiedehopf Last Thursday at 4:55 PM
 basically ... you know the plane location and the distance to the receiver.
 so you know the exact travel time for the message.
 you never sync with real time ... all clocks are just offsets towards each other.
----
+   
 other guy Last Thursday at 4:56 PM
 So on my adsbx sync stats, it says 75 peers. Does that mean I'm synced with 75 other feeders?
----
+   
 wiedehopf Last Thursday at 4:56 PM
 yes.
----
+   
 other guy Last Thursday at 4:56 PM
 Got it
----
+   
 wiedehopf Last Thursday at 4:57 PM
 the sync count for each peer tells you how many commone ADS-B location message pairs you've seen.
 how much overlap there is between you so to say (in regards to ADS-B planes)
