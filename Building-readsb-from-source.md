@@ -10,7 +10,8 @@ sudo apt install -y libncurses5-dev lighttpd
 ## Compile and install readsb:
 
 ```
-rm -r readsb
+cd
+rm -rf readsb
 git clone --depth 1 https://github.com/Mictronics/readsb.git -b dev
 cd readsb
 sed -i -e 's/, libblade.*//' debian/control
@@ -34,11 +35,30 @@ sudo reboot
 Only use this if you really know what you're doing and need this branch for some reason.
 
 ```
-rm -r readsb
+cd
+rm -rf readsb
 git clone --depth 1 https://github.com/wiedehopf/readsb.git -b dev
 cd readsb
 sed -i -e 's/, libblade.*//' debian/control
 rm ../readsb_*.deb
 dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
 sudo dpkg -i ../readsb_*.deb
+```
+
+
+### replacing dump1090-mutability on the 1.28 adsbx image:
+
+```
+cd
+rm -rf readsb
+git clone --depth 1 https://github.com/Mictronics/readsb.git -b dev
+cd readsb
+sed -i -e 's/, libblade.*//' debian/control
+rm ../readsb_*.deb
+dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
+sudo dpkg -i ../readsb_*.deb
+sudo systemctl disable --now readsb
+wget -O /home/pi/adsbexchange-dump1090_maint.sh https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/adsbexchange-dump1090_maint.sh
+chmod 755 /home/pi/adsbexchange-dump1090_maint.sh
+sudo reboot
 ```
