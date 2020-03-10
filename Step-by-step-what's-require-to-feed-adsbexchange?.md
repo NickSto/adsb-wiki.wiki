@@ -1,19 +1,19 @@
-### Get the hardware:
+1. ### Get the hardware:
 https://github.com/wiedehopf/adsb-wiki/wiki/adsb-receiver-shopping-list
 
-### Use Balena etcher or sth similar to write Raspbian Buster Lite to the sd-card:
+2. ### Use Balena etcher or sth similar to write Raspbian Buster Lite to the sd-card:
 https://www.raspberrypi.org/downloads/raspbian/
 
-### Configure for WiFi/SSH before putting the sd-card in the RPi:
+3. ### Configure for WiFi/SSH before putting the sd-card in the RPi:
 https://www.raspberrypi.org/documentation/configuration/wireless/headless.md
 
-### Setup either this:
+4. ### Setup either this:
 https://github.com/wiedehopf/adsb-scripts/wiki/Bundle-install-for-dump1090fa
 or this:
 https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 
 
-### Then setup the feed scripts:
+5. ### Then setup the feed scripts:
 https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-scripts
 
 
