@@ -3,9 +3,10 @@
 - https://store.adsbexchange.com/products/5-5dbi-1090-978-antenna
 
 ### Coax cable:
-- https://amzn.to/31xFkDM
+- https://amzn.to/31xFkDM (US Amazon)
 - LMR400 for runs longer than 5m/15ft
 - LMR240 or H155 for runs for shorter runs (LMR400 is still better)
+- MPD coax: https://usacoax.com/
 
 ### USB rtl-sdr compatible receiver choices:
 - Green stick from here: https://www.radarbox24.com/store
