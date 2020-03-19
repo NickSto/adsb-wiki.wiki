@@ -21,6 +21,7 @@
 - LMR240 or Belden H155 is also quite good coax
 - Short runs or after an LNA: LMR195, CFD200
 - US amazon: https://amzn.to/31xFkDM
+- MPD coax: https://usacoax.com/
 
 ### Better, a little pricier antennas:
 - https://www.ebay.de/itm/303279152783 (fitting cable https://www.ebay.de/itm/303219313552)
