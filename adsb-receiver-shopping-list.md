@@ -9,8 +9,8 @@
 - MPD coax: https://usacoax.com/
 
 ### USB rtl-sdr compatible receiver choices:
-- Green stick from here: https://www.radarbox24.com/store
-- Blue stick from here: https://www.amazon.com/dp/B01M7REJJW
+- Blue FA pro stick from here: https://www.amazon.com/dp/B01M7REJJW
+- Green AirNav stick from here: https://www.radarbox24.com/store
 - RTL-SDR Blog V3 from here: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/ or here https://www.amazon.com/dp/B0129EBDS2
 - Best performance: https://github.com/wiedehopf/adsb-wiki/wiki/Useful-items-for-purchase#highly-recommended-combination-of-lna--dongle
 
