@@ -29,6 +29,10 @@ sudo cp /tmp/rtl-sdr.rules /etc/udev/rules.d/
 sudo reboot
 ```
 
+### webinterface: http://192.168.XX.YY/radar
+
+In your browser, use the IP address of your Pi and add /radar at the end to view the webinterface.
+
 
 ### wiedehopf's dev branch
 
