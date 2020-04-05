@@ -16,7 +16,7 @@ git clone --depth 1 https://github.com/Mictronics/readsb.git -b dev
 cd readsb
 sed -i -e 's/, libblade.*//' debian/control
 rm ../readsb_*.deb
-dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
+dpkg-buildpackage -b --build-profiles=rtlsdr,biastee --no-sign
 sudo dpkg -i ../readsb_*.deb
 ```
 
