@@ -20,6 +20,11 @@ dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
 sudo dpkg -i ../readsb_*.deb
 ```
 
+If you want to use the `--enable-biastee` function, replace the line before the last one with this line:
+```
+dpkg-buildpackage -b --build-profiles=rtlsdr,biastee --no-sign
+```
+
 -----
 
 ## Install the rtl-sdr udev rules
