@@ -16,7 +16,7 @@ https://tar1090.adsbexchange.com/?icao=aba7d9&lat=44.292&lon=-56.039&zoom=3.0&sh
 The colored line shows where the plane was flying.
 You can press K to add timestamps to that track.
 Colors represent altitudes, orange is low, magenta is very high.
-The track labels have the speed in knots and altitude in feet in the top line, the timestamp in the bottom line:
+The track labels have the speed in knots and altitude in feet in the top line, the timestamp in the bottom line.
 
 
 All the data shown on the web page comes from volunteers who have set up a receiver and are contributing the data in real time, it's collected and shown on the online map.
