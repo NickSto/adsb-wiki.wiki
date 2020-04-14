@@ -10,8 +10,8 @@ sudo apt install -y libncurses5-dev lighttpd
 ## Compile and install readsb:
 
 ```
-cd
-rm -rf readsb
+cd /tmp
+rm /tmp/readsb -rf
 git clone --depth 1 https://github.com/Mictronics/readsb.git -b dev
 cd readsb
 sed -i -e 's/, libblade.*//' debian/control
@@ -44,8 +44,8 @@ In your browser, use the IP address of your Pi and add /radar at the end to view
 Only use this if you really know what you're doing and need this branch for some reason.
 
 ```
-cd
-rm -rf readsb
+cd /tmp
+rm /tmp/readsb -rf
 git clone --depth 1 https://github.com/wiedehopf/readsb.git -b dev
 cd readsb
 sed -i -e 's/, libblade.*//' debian/control
