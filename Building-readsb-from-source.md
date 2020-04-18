@@ -39,6 +39,22 @@ sudo reboot
 In your browser, use the IP address of your Pi and add /radar at the end to view the webinterface.
 
 
+### configuration:
+
+```
+sudo nano /etc/default/readsb
+# make changes, save with Ctrl-O and enter, exit with Ctrl-X
+sudo systemctl restart readsb
+```
+
+#### example configuration for net-only mode:
+
+Change the RECEIVER_OPTIONS line to this:
+```
+RECEIVER_OPTIONS="--net-only --net-connector 192.168.2.7,30005,beast_in"
+```
+The IP address / port is where your beast data source is.
+
 ### wiedehopf's dev branch
 
 Only use this if you really know what you're doing and need this branch for some reason.
