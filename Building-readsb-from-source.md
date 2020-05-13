@@ -55,6 +55,13 @@ RECEIVER_OPTIONS="--net-only --net-connector 192.168.2.7,30005,beast_in"
 ```
 The IP address / port is where your beast data source is.
 
+
+#### net-only: forward data from 127.0.0.1:30005 to 192.168.2.7:30004
+```
+RECEIVER_OPTIONS="--net-only --net-connector 127.0.0.1,30005,beast_in --net-connector 192.168.2.7,30004,beast_reduce_out"
+```
+
+
 ### wiedehopf's dev branch
 
 Only use this if you really know what you're doing and need this branch for some reason.
