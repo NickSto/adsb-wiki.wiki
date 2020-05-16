@@ -37,9 +37,11 @@ https://github.com/wiedehopf/graphs1090#graphs1090
 
 When asked, specify a network Beast receiver IP 127.0.0.1 port 30005 (beast protocol).
 Specifying DVB-T will interfere with the decoder you already installed.
+
 In case one of the feed clients (RB24, FR24) screws with your decoder, use the Automatic install script for the decoder again, it usually fixes your configuration for you.
 
 You already have a decoder, so disregard the `apt-get install dump1090-fa`, `apt-get install piaware` is sufficient.
+
 If you have a key issue with the FR24 script, use these commands:
 ```
 rm dung.deb
