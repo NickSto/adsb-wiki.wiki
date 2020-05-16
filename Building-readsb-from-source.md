@@ -7,6 +7,13 @@ sudo apt install -y librtlsdr-dev librtlsdr0 pkg-config dh-systemd
 sudo apt install -y libncurses5-dev lighttpd
 ```
 
+## Install the rtl-sdr udev rules
+```
+wget -O /tmp/rtl-sdr.rules https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osmocom-rtl-sdr.rules
+sudo cp /tmp/rtl-sdr.rules /etc/udev/rules.d/
+sudo udevadm control --reload-rules
+```
+
 ## Compile and install readsb:
 
 ```
@@ -27,12 +34,6 @@ dpkg-buildpackage -b --build-profiles=rtlsdr,biastee --no-sign
 
 -----
 
-## Install the rtl-sdr udev rules
-```
-wget -O /tmp/rtl-sdr.rules https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osmocom-rtl-sdr.rules
-sudo cp /tmp/rtl-sdr.rules /etc/udev/rules.d/
-sudo reboot
-```
 
 ### webinterface: http://192.168.XX.YY/radar
 
