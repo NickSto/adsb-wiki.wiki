@@ -46,4 +46,5 @@ rm dung.deb
 wget -O dung.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.25-3_armhf.deb
 sudo dkpg -i dung.deb
 sudo fr24feed --signup
+sudo systemctl restart fr24feed
 ```
