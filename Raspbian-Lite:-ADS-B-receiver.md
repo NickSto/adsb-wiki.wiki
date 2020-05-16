@@ -22,7 +22,7 @@ Choose one:
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 
-Get an extra interface (will work with both the above):
+Get an extra interface (will require readsb or dump1090-fa to be already installed):
 https://github.com/wiedehopf/tar1090#tar1090
 
 ### Feed adsbexchange
