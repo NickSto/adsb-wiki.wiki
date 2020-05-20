@@ -53,3 +53,8 @@
 
 Interesting filter for other amplifiers (i would still prefer an LNA with builtin SAW filter):
 https://www.ebay.com/itm/1-SMA-M-F-50-VBFZ-1065-Bandpass-Filter-Mini-Circuits-for-FlightAware-1090MHz/132406298935
+
+
+### filters Germany
+- https://www.amazon.de/AirNav-RadarBox-1090-ADS-B-Filter/dp/B082WR1SDF
+- https://www.rasppishop.de/1090MHz-Bandpass-Flilter-fuer-FlightAware-Stick-Pro
