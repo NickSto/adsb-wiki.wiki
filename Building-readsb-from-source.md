@@ -67,6 +67,11 @@ RECEIVER_OPTIONS="--net-only --net-connector 127.0.0.1,30005,beast_in --net-conn
 
 Only use this if you really know what you're doing and need this branch for some reason.
 
+Extra packages required:
+```
+sudo apt install zlib1g-dev zlib1g
+```
+
 ```
 cd /tmp
 rm /tmp/readsb -rf
