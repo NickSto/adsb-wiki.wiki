@@ -72,6 +72,8 @@ Extra packages required:
 sudo apt install zlib1g-dev zlib1g
 ```
 
+Get the source, compile and install it:
+
 ```
 cd /tmp
 rm /tmp/readsb -rf
