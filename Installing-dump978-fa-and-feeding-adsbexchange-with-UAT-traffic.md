@@ -6,7 +6,7 @@ Unplug non 978 SDRs and use this command:
 ```sudo rtl_eeprom -s 978```
 
 Unplug non 1090 SDRs and use this command:
-```sudo rtl_eeprom -s 978```
+```sudo rtl_eeprom -s 1090```
 
 Unplug both SDRs, plug them back in again to make the system aware of the new serials.
 A reboot will not do that.
