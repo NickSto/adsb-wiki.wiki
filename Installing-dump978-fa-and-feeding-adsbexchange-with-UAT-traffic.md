@@ -37,6 +37,11 @@ sudo systemctl restart dump978-fa
 https://github.com/adsbxchange/adsbexchange-978
 If you already feed ADS-B/1090, you'll still need this in addition to the normal feed scripts for 1090.
 
+### graphs1090
+
+graphs1090 should add 4 978 graphs at the bottom of the page:
+https://github.com/wiedehopf/graphs1090#graphs1090
+
 ### Separate non-FA display for 978 traffic:
 
 https://github.com/wiedehopf/tar1090#multiple-instances
