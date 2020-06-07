@@ -1,3 +1,5 @@
+## Don't use this guide for the adsbx image!
+
 ### Assign a serial to the SDRs
 
 Unplug non 978 SDRs and use this command:
