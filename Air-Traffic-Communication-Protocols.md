@@ -1,5 +1,3 @@
-# Air Traffic Communication Protocols
-
 Confused? That's normal! This is all pretty confusing, and the existing resources on the web are pretty bad. Here's [a video](https://www.youtube.com/watch?v=1kE1Kg0JEYs) that explains most of it pretty clearly.
 
 ## Legacy system
