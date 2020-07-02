@@ -16,32 +16,44 @@ Here's [a video](https://www.youtube.com/watch?v=fU05voAepNs) that covers most o
 
 ## ADS-B
 
-This is the most straightforward protocol. **ADS-B Out** is the broadcasting function of ADS-B. Planes equipped with ADS-B Out get their position from GPS and broadcast it automatically, once a second. Planes with **ADS-B In** can then receive these signals and know where nearby planes are, without the involvement of Air Traffic Control (**ATC**) on the ground. **ADS-B Exchange** can also listen to these signals! It's the main way we get plane location data.
+**ADS-B**, or Automatic dependent surveillance - broadcast, is the most straightforward protocol. **ADS-B Out** is the broadcasting function of ADS-B. Planes equipped with ADS-B Out get their position from GPS and broadcast it automatically, once a second. Planes with **ADS-B In** can then receive these signals and know where nearby planes are, without the involvement of Air Traffic Control (**ATC**) on the ground. **ADS-B Exchange** can also listen to these signals! It's the main way we get plane location data.
 
 The transmissions include more information than just location, too. It also includes the plane's velocity, callsign, model, and other stuff.
 
-In the US, all planes were required to equip ADS-B Out by Jan 1, 2020. It seems they have not all done so!
+There's also satellites involved! They listen to ADS-B broadcasts from planes and transmit it to special ground receivers. This is mainly intended to cover remote areas like oceans. The transmissions from the satellites are through a different protocol, but some people like [thebaldgeek](http://thebaldgeek.net/) have set up special dishes that can receive the data and feed it to ADS-B Exchange. See the raw data [here](http://thebaldgeek.net:2880/ui/)!
+
+### Adoption
+
+In the US, all planes were required to equip ADS-B Out by Jan 1, 2020. But it seems they have not all done so!
+
+Also, apparently ADS-B In is even rarer. Most airliners don't have it.
 
 ## ADS-R
 
-There are two frequencies the ADS-B transmitters use. 1090 Mhz ("1090ES") is most common on high-flying aircraft, and 978 Mhz ("UAT") is mainly used on lower-altitude [general aviation](https://en.wikipedia.org/wiki/General_aviation) planes. They don't talk to each other!
+There are two frequencies the ADS-B transmitters use. 1090 Mhz ("1090ES") is most common on high-flying aircraft (above 18,000 feet in the US), and 978 Mhz ("UAT") is mainly used on lower-altitude [general aviation](https://en.wikipedia.org/wiki/General_aviation) planes. They don't talk to each other!
 
-This is why ground stations are involved in the system. Transmitters across the country listen to both ADS-B frequencies and rebroadcast on the data on both frequencies. This is called **ADS-R**, for Rebroadcast. That's how 1090 Mhz planes find out about 978 Mhz planes, and vice versa.
-
-There's also satellites involved! They also rebroadcast ADS-B data, which is how we get info on planes flying across oceans.
+This is why ground stations are involved in the system. Transmitters across the country listen to both ADS-B frequencies and rebroadcast on the data on both frequencies. This is called **ADS-R**, with an R for "Rebroadcast". That's how 1090 Mhz planes find out about 978 Mhz planes, and vice versa. However, there aren't that many planes with ADS-B In, and some towers only broadcast ADS-R and TIS-B unless there's a plane nearby with ADS-B In.
 
 ## TIS-B
 
-There are still planes out there without ADS-B equipped or enabled. Planes can't see them just by listening on their ADS-B In. But existing radars on the ground can. So ground stations help out by broadcasting that info to planes. This is called **TIS-B**.
+There are still planes out there without ADS-B equipped or enabled. Planes can't see them just by listening on their ADS-B In. But existing radars on the ground can. So ground stations help out by broadcasting that info to planes. This is called **TIS-B**, or Traffic information service - broadcast.
 
 ## FIS-B
 
-The ADS-B system is also used to provide weather information to planes. This is only transmitted on the 978 Mhz frequency for some reason, and it's referred to as **FIS-B**.
+The ADS-B system is also used to provide weather information to planes. This is only transmitted on the 978 Mhz frequency for some reason, and it's referred to as **FIS-B**, or Flight information services - broadcast.
 
 ## TAS/TCAS
 
 For safety, planes can be equipped with a Traffic Collision Avoidance System (**TCAS**) and/or Traffic Advisory System (**TAS**). These are short-range systems meant to warn pilots of nearby aircraft they're in danger of hitting. These work like like SSR, broadcasting on 1030 Mhz and receiving transponder replies on 1090 Mhz.
 
+## ADS-A/ADS-C
+
+The C in **ADS-C** stands for "Contract". It's also known as **ADS-A** ("Addressed"). It's a two-way communication protocol for ground controllers to request certain things from aircraft. One thing it does is it lets controllers communicate with aircraft in the middle of the ocean or remote areas via satellites. It tells planes how often to report their location, usually on the order of every 10 minutes, but in the future it will be 3.2 minutes.
+
+**ADS-C** is communicated over the Aircraft Communications Addressing and Reporting System (**ACARS**) protocol.
+
+There's some info about it on [this page](https://www.inmarsat.com/blog/whats-the-big-deal-about-the-faas-commitment-to-use-ads-c/) (the section "What exactly is the difference between space-based ADS-B and ADS-C?").
+
 ## ADS-B Exchange
 
-So where does the data for ADS-B Exchange's map come from? The site is powered by a network of crowdsourced **feeders**. Basically, volunteers set up radio receivers in their homes. They act like ADS-B In receivers, listening to ADS-B signals on 978 Mhz and 1090 Mhz. They can hear planes, as well as ADS-R and TIS-B from ground stations. They can even receive ADS-R from satellites!
+So where does the data for ADS-B Exchange's map come from? The site is powered by a network of crowdsourced **feeders**. Basically, volunteers set up radio receivers in their homes. They act like ADS-B In receivers, listening to ADS-B signals on 978 Mhz and 1090 Mhz. They can hear planes, as well as ADS-R and TIS-B from ground stations. And some people set up special receivers that can receive ADS-B and ADS-C info from satellites.
