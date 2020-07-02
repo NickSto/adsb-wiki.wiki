@@ -8,6 +8,8 @@ Historically, air traffic has been monitored by ground radar. Airports and other
 
 To address these limitations, people created **SSR** (Secondary Surveillance Radar) and transponders. An airport can send out an "interrogation" signal on 1030 Mhz. When a transponder receives an interrogation signal, it replies on 1090 Mhz with a few bits of information. The information includes, at the very least, the plane's identity, via a code called its **squawk**. If the transponder is using **Mode A**, that's all it includes. **Mode C** also gives the plane's identity, but adds its altitude. **Mode S** is a newer mode that adds even more information.
 
+One thing Mode S adds is an **ICAO** address. This is a 24-bit code that's meant to permanently identify an aircraft. They're usually displayed in hexadecimal, like "A026E1". This code is displayed as the 2nd line in the details pane for aircraft on the [ADS-B Exchange map](https://tar1090.adsbexchange.com/). It's also how aircraft are identified in "Share" links like [https://tar1090.adsbexchange.com/?icao=ae1165](https://tar1090.adsbexchange.com/?icao=ae1165).
+
 #### Limitations
 
 SSR can have issues. If two planes are close to each other, their transponder replies can get mixed up, resulting in **Garbling**. If a transponder is replying to one ground station while another ground station is listening, the resulting confusion is called **Fruiting**. Also, radio reflections from the ground or mountains can cause **Ghost Targets**. Lastly, there are only 4096 possible squawk codes, a lot fewer than there are aircraft! So these codes can't be permanent identities. Instead, they're temporary, chosen by the Air Traffic Control (**ATC**) in charge of the airspace you're currently flying through.
