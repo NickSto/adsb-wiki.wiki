@@ -6,17 +6,17 @@ Historically, air traffic has been monitored by ground radar. Airports and other
 
 ### SSR
 
-To address these limitations, people created **SSR** (Secondary Surveillance Radar) and transponders. An airport can send out an "interrogation" signal on 1030 Mhz. When a transponder receives an interrogation signal, it replies on 1090 Mhz with a few bits of information. The information includes, at the very least, the plane's identity. If the transponder is using **Mode A**, that's all it includes. **Mode C** also gives the plane's identity, but adds its altitude. **Mode S** is a newer mode that adds even more information.
+To address these limitations, people created **SSR** (Secondary Surveillance Radar) and transponders. An airport can send out an "interrogation" signal on 1030 Mhz. When a transponder receives an interrogation signal, it replies on 1090 Mhz with a few bits of information. The information includes, at the very least, the plane's identity, via a code called its **squawk**. If the transponder is using **Mode A**, that's all it includes. **Mode C** also gives the plane's identity, but adds its altitude. **Mode S** is a newer mode that adds even more information.
 
 #### Limitations
 
-SSR can have issues. If two planes are close to each other, their transponder replies can get mixed up, resulting in **Garbling**. If a transponder is replying to one ground station while another ground station is listening, the resulting confusion is called **Fruiting**. Also, radio reflections from the ground or mountains can cause **Ghost Targets**. Lastly, **Mode A** only has 4096 possible identification codes, a lot fewer than there are aircraft! So these codes can't be permanent identities.
+SSR can have issues. If two planes are close to each other, their transponder replies can get mixed up, resulting in **Garbling**. If a transponder is replying to one ground station while another ground station is listening, the resulting confusion is called **Fruiting**. Also, radio reflections from the ground or mountains can cause **Ghost Targets**. Lastly, there are only 4096 possible squawk codes, a lot fewer than there are aircraft! So these codes can't be permanent identities. Instead, they're temporary, chosen by the Air Traffic Control (**ATC**) in charge of the airspace you're currently flying through.
 
 Here's [a video](https://www.youtube.com/watch?v=fU05voAepNs) that covers most of this.
 
 ## ADS-B
 
-**ADS-B**, or Automatic dependent surveillance - broadcast, is the most straightforward protocol. **ADS-B Out** is the broadcasting function of ADS-B. Planes equipped with ADS-B Out get their position from GPS and broadcast it automatically, once a second. Planes with **ADS-B In** can then receive these signals and know where nearby planes are, without the involvement of Air Traffic Control (**ATC**) on the ground. **ADS-B Exchange** can also listen to these signals! It's the main way we get plane location data.
+**ADS-B**, or Automatic dependent surveillance - broadcast, is the most straightforward protocol. **ADS-B Out** is the broadcasting function of ADS-B. Planes equipped with ADS-B Out get their position from GPS and broadcast it automatically, once a second. Planes with **ADS-B In** can then receive these signals and know where nearby planes are, without the involvement of ATC on the ground. **ADS-B Exchange** can also listen to these signals! It's the main way we get plane location data.
 
 The transmissions include more information than just location, too. It also includes the plane's velocity, callsign, model, and other stuff.
 
