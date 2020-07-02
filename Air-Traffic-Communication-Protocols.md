@@ -1,0 +1,49 @@
+# Air Traffic Communication Protocols
+
+Confused? That's normal! This is all pretty confusing, and the existing resources on the web are pretty bad. Here's [a video](https://www.youtube.com/watch?v=1kE1Kg0JEYs) that explains most of it pretty clearly.
+
+## Legacy system
+
+Historically, air traffic has been monitored by ground radar. Airports and other stations have a main radar that can detect nearby aircraft. It's limited, though. It doesn't update that often - usually sweeps are in the neighborhood of 6 seconds apart. And most non-military radar can't tell what your altitude is. It also can't tell who you are - your callsign or other identifier. It just knows *something* is there. This basic, reflection-based radar is called the **primary radar**.
+
+### SSR
+
+To address these limitations, people created **SSR** (Secondary Surveillance Radar) and transponders. An airport can send out an "interrogation" signal on 1030 Mhz. When a transponder receives an interrogation signal, it replies on 1090 Mhz with a few bits of information. The information includes, at the very least, the plane's identity. If the transponder is using **Mode A**, that's all it includes. **Mode C** also gives the plane's identity, but adds its altitude. **Mode S** is a newer mode that adds even more information.
+
+#### Limitations
+
+SSR can have issues. If two planes are close to each other, their transponder replies can get mixed up, resulting in **Garbling**. If a transponder is replying to one ground station while another ground station is listening, the resulting confusion is called **Fruiting**. Also, radio reflections from the ground or mountains can cause **Ghost Targets**. Lastly, **Mode A** only has 4096 possible identification codes, a lot fewer than there are aircraft! So these codes can't be permanent identities.
+
+Here's [a video](https://www.youtube.com/watch?v=fU05voAepNs) that covers most of this.
+
+## ADS-B
+
+This is the most straightforward protocol. **ADS-B Out** is the broadcasting function of ADS-B. Planes equipped with ADS-B Out get their position from GPS and broadcast it automatically, once a second. Planes with **ADS-B In** can then receive these signals and know where nearby planes are, without the involvement of Air Traffic Control (**ATC**) on the ground. **ADS-B Exchange** can also listen to these signals! It's the main way we get plane location data.
+
+The transmissions include more information than just location, too. It also includes the plane's velocity, callsign, model, and other stuff.
+
+In the US, all planes were required to equip ADS-B Out by Jan 1, 2020. It seems they have not all done so!
+
+## ADS-R
+
+There are two frequencies the ADS-B transmitters use. 1090 Mhz ("1090ES") is most common on high-flying aircraft, and 978 Mhz ("UAT") is mainly used on lower-altitude [general aviation](https://en.wikipedia.org/wiki/General_aviation) planes. They don't talk to each other!
+
+This is why ground stations are involved in the system. Transmitters across the country listen to both ADS-B frequencies and rebroadcast on the data on both frequencies. This is called **ADS-R**, for Rebroadcast. That's how 1090 Mhz planes find out about 978 Mhz planes, and vice versa.
+
+There's also satellites involved! They also rebroadcast ADS-B data, which is how we get info on planes flying across oceans.
+
+## TIS-B
+
+There are still planes out there without ADS-B equipped or enabled. Planes can't see them just by listening on their ADS-B In. But existing radars on the ground can. So ground stations help out by broadcasting that info to planes. This is called **TIS-B**.
+
+## FIS-B
+
+The ADS-B system is also used to provide weather information to planes. This is only transmitted on the 978 Mhz frequency for some reason, and it's referred to as **FIS-B**.
+
+## TAS/TCAS
+
+For safety, planes can be equipped with a Traffic Collision Avoidance System (**TCAS**) and/or Traffic Advisory System (**TAS**). These are short-range systems meant to warn pilots of nearby aircraft they're in danger of hitting. These work like like SSR, broadcasting on 1030 Mhz and receiving transponder replies on 1090 Mhz.
+
+## ADS-B Exchange
+
+So where does the data for ADS-B Exchange's map come from? The site is powered by a network of crowdsourced **feeders**. Basically, volunteers set up radio receivers in their homes. They act like ADS-B In receivers, listening to ADS-B signals on 978 Mhz and 1090 Mhz. They can hear planes, as well as ADS-R and TIS-B from ground stations. They can even receive ADS-R from satellites!
