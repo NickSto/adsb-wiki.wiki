@@ -8,13 +8,15 @@ Historically, air traffic has been monitored by ground radar. Airports and other
 
 To address these limitations, people created **SSR** (Secondary Surveillance Radar) and transponders. An airport can send out an "interrogation" signal on 1030 Mhz. When a transponder receives an interrogation signal, it replies on 1090 Mhz with a few bits of information. The information includes, at the very least, the plane's identity, via a code called its **squawk**. If the transponder is using **Mode A**, that's all it includes. **Mode C** also gives the plane's identity, but adds its altitude. **Mode S** is a newer mode that adds even more information.
 
+Here's [a video](https://www.youtube.com/watch?v=fU05voAepNs) that covers most of this.
+
+#### ICAO address
+
 One thing Mode S adds is an **ICAO** address. This is a 24-bit code that's meant to permanently identify an aircraft. They're usually displayed in hexadecimal, like "A026E1". This code is displayed as the 2nd line in the details pane for aircraft on the [ADS-B Exchange map](https://tar1090.adsbexchange.com/). It's also how aircraft are identified in "Share" links like [https://tar1090.adsbexchange.com/?icao=ae1165](https://tar1090.adsbexchange.com/?icao=ae1165).
 
 #### Limitations
 
 SSR can have issues. If two planes are close to each other, their transponder replies can get mixed up, resulting in **Garbling**. If a transponder is replying to one ground station while another ground station is listening, the resulting confusion is called **Fruiting**. Also, radio reflections from the ground or mountains can cause **Ghost Targets**. Lastly, there are only 4096 possible squawk codes, a lot fewer than there are aircraft! So these codes can't be permanent identities. Instead, they're temporary, chosen by the Air Traffic Control (**ATC**) in charge of the airspace you're currently flying through.
-
-Here's [a video](https://www.youtube.com/watch?v=fU05voAepNs) that covers most of this.
 
 ## ADS-B
 
@@ -34,11 +36,17 @@ Also, apparently ADS-B In is even rarer. Most airliners don't have it.
 
 There are two frequencies the ADS-B transmitters use. 1090 Mhz ("1090ES") is most common on high-flying aircraft (above 18,000 feet in the US), and 978 Mhz ("UAT") is mainly used on lower-altitude [general aviation](https://en.wikipedia.org/wiki/General_aviation) planes. They don't talk to each other!
 
-This is why ground stations are involved in the system. Transmitters across the country listen to both ADS-B frequencies and rebroadcast on the data on both frequencies. This is called **ADS-R**, with an R for "Rebroadcast". That's how 1090 Mhz planes find out about 978 Mhz planes, and vice versa. However, there aren't that many planes with ADS-B In, and some towers only broadcast ADS-R and TIS-B unless there's a plane nearby with ADS-B In.
+This is why ground stations are involved in the system. Transmitters across the country listen to both ADS-B frequencies and rebroadcast on the data on both frequencies. This is called **ADS-R**, with an R for "Rebroadcast". That's how 1090 Mhz planes find out about 978 Mhz planes, and vice versa.
+
+### Restrictions
+
+Also, towers only broadcast ADS-R and TIS-B data relevant to specific planes nearby that have ADS-B In. The data only includes aircraft within 15 nautical miles and 5,000 vertical feet (3,500 for TIS-B) of the ADS-B In plane. And the towers find out about nearby ADS-B In planes when the planes announce themselves on ADS-B Out. So passive ADS-B In listeners (like ADS-B Exchange) only find out about the ADS-R and TIS-B aircraft near certain planes. And since there aren't that many planes with both ADS-B In and Out, coverage is spotty at best. [This page](https://ipadpilotnews.com/2019/09/ads-b-traffic-when-does-it-work-when-does-it-not/) gives the details.
 
 ## TIS-B
 
-There are still planes out there without ADS-B equipped or enabled. Planes can't see them just by listening on their ADS-B In. But existing radars on the ground can. So ground stations help out by broadcasting that info to planes. This is called **TIS-B**, or Traffic information service - broadcast.
+There are still planes out there without ADS-B equipped or enabled. Planes can't see them just by listening on their ADS-B In. But existing radars on the ground can. So ground stations help out by broadcasting that info to planes. This is called **TIS-B**, or Traffic information service - broadcast. To be included in TIS-B data, aircraft must include altitude info in their transponder signals. That is, they must have at least Mode C enabled.
+
+Note: see the section about ADS-R restrictions above for limitations that apply to TIS-B too.
 
 ## FIS-B
 
