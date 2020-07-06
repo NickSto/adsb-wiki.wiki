@@ -1,0 +1,5 @@
+## Type code
+
+This tells you what model aircraft it is. It doesn't just say "767" or "A380", though. It uses codes standardized by [ICAO](https://en.wikipedia.org/wiki/ICAO) called Type Designators. Sometimes they're the same as the plane's actual model name, like "A320" or " B737". But more often it's something like "B789", which is the Boeing 787-9. You can usually just google them and you'll get a result. Or, failing that, you can look them up [here](https://doc8643.com/) or on this [Wikipedia page](https://en.wikipedia.org/wiki/List_of_aircraft_type_designators).
+
+There are some special codes that don't correspond to a particular model of aircraft. Instead, they're for whole categories of unusual aircraft, like BALL for balloons or GLID for gliders. There's also ZZZZ for experimental craft that hasn't been assigned a code yet. You can see the full list [here](https://support.foreflight.com/hc/en-us/articles/204480765-What-model-or-type-designation-should-I-use-for-my-aircraft-when-filing-)
