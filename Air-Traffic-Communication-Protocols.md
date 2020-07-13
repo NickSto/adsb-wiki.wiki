@@ -6,7 +6,7 @@ Historically, air traffic has been monitored by ground radar. Airports and other
 
 ### SSR
 
-To address these limitations, people created **SSR** (Secondary Surveillance Radar) and transponders. An airport can send out an "interrogation" signal on 1030 Mhz. When a transponder receives an interrogation signal, it replies on 1090 Mhz with a few bits of information. The information includes, at the very least, the plane's identity, via a code called its **squawk**. If the transponder is using **Mode A**, that's all it includes. **Mode C** also gives the plane's identity, but adds its altitude. **Mode S** is a newer mode that adds even more information.
+To address these limitations, people created **SSR** (Secondary Surveillance Radar) and transponders. An airport can send out an "interrogation" signal on 1030 Mhz. When a transponder receives an interrogation signal, it replies on 1090 Mhz with a few bits of information. The information includes, at the very least, the plane's identity, via a code called its **squawk**. If the transponder is using **Mode A**, that's all it includes. **Mode C** also gives the plane's identity, but adds its altitude. **Mode S** is a newer mode that adds even more information. S is the only one that shows up on ADS-B Exchange (via [MLAT](https://en.wikipedia.org/wiki/Multilateration)).
 
 Here's [a video](https://www.youtube.com/watch?v=fU05voAepNs) that covers most of this.
 
