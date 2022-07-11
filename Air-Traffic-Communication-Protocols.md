@@ -12,7 +12,7 @@ Here's [a video](https://www.youtube.com/watch?v=fU05voAepNs) that covers most o
 
 #### ICAO address
 
-One thing Mode S adds is an **ICAO** address. This is a 24-bit code that's meant to permanently identify an aircraft. They're usually displayed in hexadecimal, like "A026E1". This code is displayed as the 2nd line in the details pane for aircraft on the [ADS-B Exchange map](https://tar1090.adsbexchange.com/). It's also how aircraft are identified in "Share" links like [https://tar1090.adsbexchange.com/?icao=ae1165](https://tar1090.adsbexchange.com/?icao=ae1165).
+One thing Mode S adds is an **ICAO** address. This is a 24-bit code that's meant to permanently identify an aircraft. They're usually displayed in hexadecimal, like "A026E1". This code is displayed as the 2nd line in the details pane for aircraft on the [ADS-B Exchange map](https://globe.adsbexchange.com/). It's also how aircraft are identified in "Share" links like [https://globe.adsbexchange.com/?icao=ae1165](https://globe.adsbexchange.com/?icao=ae1165).
 
 #### Limitations
 
