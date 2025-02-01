@@ -8,7 +8,9 @@ Historically, air traffic has been monitored by ground radar. Airports and other
 
 To address these limitations, people created **SSR** (Secondary Surveillance Radar) and transponders. An airport can send out an "interrogation" signal on 1030 Mhz. When a transponder receives an interrogation signal, it replies on 1090 Mhz with a few bits of information. The information includes, at the very least, the plane's identity, via a code called its **squawk**. If the transponder is using **Mode A**, that's all it includes. **Mode C** also gives the plane's identity, but adds its altitude. **Mode S** is a newer mode that adds even more information. S is the only one that shows up on ADS-B Exchange (via [MLAT](https://en.wikipedia.org/wiki/Multilateration)).
 
-Here's [a video](https://www.youtube.com/watch?v=fU05voAepNs) that covers most of this.
+The military uses a different set of modes, numbered 1 through 5. Mode 3 corresponds to Mode A and C. The military also uses Mode S though. Mode 5 apparently is an encrypted version of Mode S and ADS-B. Supposedly the FAA can decrypt it. Maybe this is a reason military aircraft don't show up?
+
+[This Wikipedia article](https://en.wikipedia.org/wiki/Aviation_transponder_interrogation_modes) has a good overview. And [this video](https://www.youtube.com/watch?v=fU05voAepNs) covers most of this.
 
 #### ICAO address
 
@@ -55,6 +57,10 @@ The ADS-B system is also used to provide weather information to planes. This is 
 ## TAS/TCAS
 
 For safety, planes can be equipped with a Traffic Collision Avoidance System (**TCAS**) and/or Traffic Advisory System (**TAS**). These are short-range systems meant to warn pilots of nearby aircraft they're in danger of hitting. These work like like SSR, broadcasting on 1030 Mhz and receiving transponder replies on 1090 Mhz.
+
+TCAS doesn't need an ADS-B transponder that broadcasts its location. It only needs one that broadcasts its altitude (e.g. as old as Mode C). It figures out whether the other aircraft is on a collision course [by using time of flight](https://aviation.stackexchange.com/questions/1883/how-does-tcas-work) to determine the distance to the other aircraft, plus a directional antennae to determine its direction. Technically it may not even need the direction, because the basic algorithm simply looks at the altitude, distance, and closing speed (which it can get by two distance measurements) to determine if there's a risk of collision.
+
+If there's a risk of collision, it will issue a warning. Modern versions of TCAS will also issue a resolution advisory (RA), as long as the aircraft is more than 1000 feet above ground level. Below 1000 feet, there's a risk that it could send you into the ground. It will tell one aircraft to ascend and the other to descend, coordinating between the two TCAS systems to make sure they don't choose the same direction.
 
 ## ADS-A/ADS-C
 
